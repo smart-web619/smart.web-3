@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+    <style>
+        /* ڕێکخستنی گشتی و فۆنت */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f4f7f6; /* ڕەنگێکی سپی مایل بە خۆڵەمێشی */
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            color: #333;
+        }
+
+        /* کارتە سەرەکییەکە */
+        .resume-card {
+            background: #ffffff;
+            max-width: 850px;
+            width: 100%;
+            border-radius: 8px; /* گۆشەی کەمتر خڕ بۆ شێوەیەکی فەرمی */
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            border-top: 10px solid #1a2a6c; /* هێڵێکی شینی تۆخی فەرمی */
+        }
+
+        /* بەشی سەرەوە (Header) */
+        header {
+            background: #1a2a6c; /* ڕەنگی شینی دەریایی (Navy Blue) */
+            padding: 50px 40px;
+            text-align: left; /* فەرمی ترە */
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            object-fit: cover;
+            border-radius: 8px; /* وێنەی چوارگۆشەی کەمێک خڕ */
+            border: 3px solid #f4f7f6;
+        }
+
+        /* ناوەڕۆک */
+        .content {
+            padding: 40px;
+        }
+
+        h2 {
+            color: #1a2a6c;
+            border-bottom: 2px solid #1a2a6c;
+            padding-bottom: 5px;
+            margin-top: 30px;
+            font-size: 1.3rem;
+            text-transform: uppercase;
+        }
+
+        /* ستایلی بەشی Skills */
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 10px;
+        }
+
+        .skills-list li {
+            background: #f0f2f5;
+            color: #1a2a6c;
+            padding: 10px;
+            border-left: 4px solid #1a2a6c; /* هێڵێکی فەرمی لە تەنیشت سکڵەکان */
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        /* بەشی پەیوەندی */
+        .contact-info {
+            display: flex;
+            justify-content: space-between;
+            background: #1a2a6c;
+            color: white;
+            padding: 20px;
+            border-radius: 4px;
+            margin-top: 20px;
+        }
+
+        .contact-info p {
+            margin: 0;
+            font-size: 0.9rem;
+        }
+
+        /* مۆبایل */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume-card">
+    <header>
+        <img src="t.jpeg" alt="Profile Photo" class="profile-img">
+        <div>
+            <h1>Your Name</h1>
+            <p style="margin-top: 10px; font-size: 1.1rem; opacity: 0.9;">Web Developer & Systems Analyst</p>
+        </div>
+    </header>
+
+    <div class="content">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Magnam itaque totam repellat illum excepturi possimus maxime aliquid exercitationem.</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <p><strong>Faculty of Commerce</strong> | Cairo University<br>
+            Accounting Department (2017 - 2021)</p>
+        </section>
+
+        <section id="experience">
+            <h2>Work Experience</h2>
+            <p><strong>Senior Web Developer</strong><br>
+            Tech Solutions, Erbil (2022 - Present)</p>
+            <p><strong>Junior Developer</strong><br>
+            Global Systems, Jan 2019 - May 2020</p>
+        </section>
+
+        <section id="skills">
+            <h2>Professional Skills</h2>
+            <ul class="skills-list">
+                <li>Programming</li>
+                <li>Data Analytics</li>
+                <li>Project Management</li>
+                <li>Graphic Design</li>
+                <li>Digital Marketing</li>
+                <li>Strategic Planning</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <div class="contact-info">
+                <span>📞 Phone: +964 751 548 1629</span>
+                <span>📧 Email: Smart.Web619@gmail.com</span>
+            </div>
+        </section>
+    </div>
+</div>
+
+</body>
+</html>
